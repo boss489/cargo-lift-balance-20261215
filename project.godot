@@ -1,0 +1,10 @@
+config_version=5
+[application]
+config/name="제3부두: 화물 균형실"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=920
+window/size/viewport_height=680
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.035,0.075,0.11,1)
